@@ -1,0 +1,41 @@
+import { Slide01Title } from "./Slide01Title.jsx";
+import { Slide02AboutMe } from "./Slide02AboutMe.jsx";
+import { Slide02bMyRole } from "./Slide02bMyRole.jsx";
+import { Slide02cMyPov } from "./Slide02cMyPov.jsx";
+import { Slide02ResumeCV } from "./Slide02ResumeCV.jsx";
+import { Slide03Comparison } from "./Slide03Comparison.jsx";
+import { Slide04ATS } from "./Slide04ATS.jsx";
+import { Slide05BestDo } from "./Slide05BestDo.jsx";
+import { Slide06BestAvoid } from "./Slide06BestAvoid.jsx";
+import { Slide06bGoodVsBad } from "./Slide06bGoodVsBad.jsx";
+import { Slide07ExampleCyber } from "./Slide07ExampleCyber.jsx";
+import { Slide08ExampleHCC } from "./Slide08ExampleHCC.jsx";
+import { Slide08bExampleFarhan } from "./Slide08bExampleFarhan.jsx";
+import { Slide09Interview } from "./Slide09Interview.jsx";
+import { Slide09bDeloitteStages } from "./Slide09bDeloitteStages.jsx";
+import { Slide10Star } from "./Slide10Star.jsx";
+import { Slide10bStarExample } from "./Slide10bStarExample.jsx";
+import { Slide11InternDoDont } from "./Slide11InternDoDont.jsx";
+import { Slide12Closing } from "./Slide12Closing.jsx";
+
+export const slides = [
+  { id: "title", component: Slide01Title },
+  { id: "about-me", component: Slide02AboutMe },
+  { id: "deloitte-stages", component: Slide09bDeloitteStages },
+  { id: "my-role", component: Slide02bMyRole },
+  { id: "my-pov", component: Slide02cMyPov },
+  { id: "resume-cv", component: Slide02ResumeCV },
+  { id: "comparison", component: Slide03Comparison },
+  { id: "ats", component: Slide04ATS },
+  { id: "best-do", component: Slide05BestDo },
+  { id: "best-avoid", component: Slide06BestAvoid },
+  { id: "good-vs-bad", component: Slide06bGoodVsBad },
+  { id: "example-cyber", component: Slide07ExampleCyber },
+  { id: "example-hcc", component: Slide08ExampleHCC },
+  { id: "example-farhan", component: Slide08bExampleFarhan },
+  { id: "interview", component: Slide09Interview },
+  { id: "star", component: Slide10Star },
+  { id: "star-example", component: Slide10bStarExample },
+  { id: "intern-do-dont", component: Slide11InternDoDont },
+  { id: "closing", component: Slide12Closing },
+];
